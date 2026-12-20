@@ -92,8 +92,6 @@ datashield-lightweight-labs ··· initiative hub
 
 This repo builds a static site that publishes **《如何在网络中保护隐私》** (*How to Protect Your Privacy Online*), a hands-on, Chinese-language guide.
 
-> [!NOTE]
-> Guide written by **[KallyDev](https://github.com/kallydev) and the community** (Oct 2021), as credited in the article's byline. It's hosted here as part of the lab's privacy-education resources.
 
 ```text
 如何在网络中保护隐私
